@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Dataset downloads (can be re-downloaded)
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
